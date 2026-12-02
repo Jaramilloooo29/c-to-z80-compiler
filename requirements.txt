@@ -1,0 +1,4 @@
+ply
+ttkbootstrap
+Pillow
+graphviz

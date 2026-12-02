@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Archivos generados por PLY y ejecuciones locales
+parsetab.py
+parser.out
+src/**/arbol_sintactico.png
+src/**/arbol_sintactico.jpg
+src/**/codigo.asm
+src/**/codigo.hex
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
